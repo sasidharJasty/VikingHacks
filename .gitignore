@@ -1,43 +1,25 @@
-# Learn more https://docs.github.com/en/get-started/getting-started-with-git/ignoring-files
+# Python caches
+__pycache__/
+*.py[cod]
 
-# dependencies
-node_modules/
+# Virtual environments
+.venv/
+backend/env/
 
-# Expo
-.expo/
-dist/
-web-build/
-expo-env.d.ts
+# Backend runtime/generated artifacts
+backend/data/active_video.json
+backend/data/chain_of_custody.jsonl
+backend/data/evidence_metadata.json
+backend/data/evidence_encrypted/
+backend/data/reports/
+backend/data/videos/
+backend/*__annotated.mp4
+backend/p.mp4
 
-# Native
-.kotlin/
-*.orig.*
-*.jks
-*.p8
-*.p12
-*.key
-*.mobileprovision
+# Frontend/build artifacts
+frontend/node_modules/
+frontend/dist/
 
-# Metro
-.metro-health-check*
-
-# debug
-npm-debug.*
-yarn-debug.*
-yarn-error.*
-
-# macOS
+# OS/editor
 .DS_Store
-*.pem
-
-# local env files
-.env*.local
-
-# typescript
-*.tsbuildinfo
-
-app-example
-
-# generated native folders
-/ios
-/android
+.vscode/
